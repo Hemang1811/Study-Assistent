@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: study-assistant-backend
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/study_assistant}
+  data:
+    mongodb:
+      auto-index-creation: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+gemini:
+  api-key: ${GEMINI_API_KEY:your-gemini-api-key-here}
+  model: gemini-2.5-flash
+
+jwt:
+  secret: ${JWT_SECRET:super-secret-dev-key-that-is-at-least-32-characters-long}
+  expiration-ms: 86400000

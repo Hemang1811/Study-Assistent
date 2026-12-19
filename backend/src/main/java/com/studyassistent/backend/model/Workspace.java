@@ -1,10 +1,10 @@
-package com.studyassistant.backend.model;
+package com.studyassistent.backend.model;
 
 import lombok.AllArgsConstructor;
 import lombok.NoArgsConstructor;
 import lombok.Data;
 import lombok.Builder;
-import org.springframework.data.annotation.ID;
+import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.index.Indexed;
 import org.springframework.data.mongodb.core.mapping.Document;
 

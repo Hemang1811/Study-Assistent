@@ -1,4 +1,4 @@
-package com.studyaddistant.backend.model;
+package com.studyassistent.backend.model;
 
 public enum RateLimitTier{
     FREE,

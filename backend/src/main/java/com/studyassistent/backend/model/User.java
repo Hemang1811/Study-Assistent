@@ -1,4 +1,4 @@
-package com.studyassistant.backend.model;
+package com.studyassistent.backend.model;
 
 import lombok.AllArgsConstructor;
 import lombok.NoArgsConstructor;
@@ -31,6 +31,6 @@ public class User{
     private long totalTokenConsumed = 0L;
 
     @Builder.Default
-    private Indtant createdAt = Instant.now();
+    private Instant createdAt = Instant.now();
 }
 
