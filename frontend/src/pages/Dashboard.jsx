@@ -168,7 +168,7 @@ export default function Dashboard({ user, onLogout }) {
             </div>
             <div>
               <h1 className="text-sm font-bold text-white flex items-center gap-1">
-                StudyForge AI <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
+                Study/Interview Assisant <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
               </h1>
               <span className="text-[11px] text-slate-400">Multi-Tenant Assistant</span>
             </div>
@@ -293,7 +293,7 @@ export default function Dashboard({ user, onLogout }) {
               <div className="p-4 rounded-2xl bg-indigo-600/10 border border-indigo-500/20 text-indigo-400">
                 <Sparkles className="w-8 h-8" />
               </div>
-              <h3 className="text-lg font-semibold text-white">Welcome to StudyForge AI</h3>
+              <h3 className="text-lg font-semibold text-white">Welcome to Study/Interview Assisant </h3>
               <p className="text-sm text-slate-400">
                 Create a dedicated workspace in the sidebar for any subject or technical interview topic, or upload a PDF to test yourself with an AI-generated quiz.
               </p>

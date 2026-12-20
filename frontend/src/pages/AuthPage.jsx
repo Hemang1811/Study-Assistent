@@ -47,7 +47,7 @@ export default function AuthPage({ onAuthSuccess }) {
           </div>
           <div>
             <h1 className="text-xl font-bold tracking-tight text-white flex items-center gap-1.5">
-              StudyForge AI <Sparkles className="w-4 h-4 text-indigo-400" />
+              Study/Interview Assisant <Sparkles className="w-4 h-4 text-indigo-400" />
             </h1>
             <p className="text-xs text-slate-400">Context-Aware Study & Interview Assistant</p>
           </div>
