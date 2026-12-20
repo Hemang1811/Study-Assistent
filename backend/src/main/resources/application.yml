@@ -4,6 +4,9 @@ server:
 spring:
   application:
     name: study-assistant-backend
+  web:
+    error:
+      include-message: always
   mongodb:
     uri: ${MONGODB_URI:mongodb://localhost:27017/study_assistant}
   data:
@@ -16,7 +19,7 @@ spring:
 
 gemini:
   api-key: ${GEMINI_API_KEY:your-gemini-api-key-here}
-  model: gemini-2.5-flash
+  model: gemini-3.5-flash-lite
 
 jwt:
   secret: ${JWT_SECRET:super-secret-dev-key-that-is-at-least-32-characters-long}
